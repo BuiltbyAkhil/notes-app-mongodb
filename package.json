@@ -1,0 +1,16 @@
+{
+  "name": "notes-app-mongo",
+  "version": "1.0.0",
+  "description": "Notes app using Node.js http and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.22.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}

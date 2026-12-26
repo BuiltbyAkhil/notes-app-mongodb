@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #dfe7e4; color: #1d2b36; font: 16px/1.5 "Segoe UI", system-ui, sans-serif; }
+main { max-width: 900px; margin: 0 auto; padding: 32px 16px; }
+h1 { font: 700 2.4rem Georgia, serif; margin: 0 0 20px; }
+form { display: grid; gap: 8px; background: #fff; padding: 20px; border-top: 6px solid #1f6f78; }
+input, textarea { font: inherit; padding: 10px; border: 1px solid #9aabb3; border-radius: 4px; resize: vertical; }
+button { font: inherit; cursor: pointer; border-radius: 4px; border: 1px solid #1f6f78; background: #1f6f78; color: #fff; padding: 8px 16px; justify-self: start; }
+:focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
+#notes { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 16px; }
+/* index card: red heading rule, blue writing lines */
+.card { display: flex; flex-direction: column; background: #fffdf6; padding: 14px 16px; border: 1px solid #c5ccc4; overflow-wrap: anywhere; }
+.card h2 { margin: 0; font: 700 1.15rem/1.5 Georgia, serif; border-bottom: 2px solid #c4524a; }
+.card p { flex: 1; margin: 0 0 12px; white-space: pre-wrap; line-height: 28px; min-height: 84px; background: repeating-linear-gradient(transparent 0 27px, #c9dbe6 27px 28px); }
+.card small { color: #5c6b73; margin-bottom: 8px; }
+.card button { background: transparent; color: #a3332b; border-color: #a3332b; align-self: flex-start; }
